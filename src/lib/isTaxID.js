@@ -144,7 +144,7 @@ function csCzCheck(tin) {
       // Some numbers up to and including 1985 are still valid if
       // check (last) digit equals 0 and modulo of first 9 digits equals 10
       const checkdigit = parseInt(tin.slice(0, 9), 10) % 11;
-      if (parseInt(full_year, 10) < 1986 && checkdigit === 10) {
+      if (Number.parseInt(full_year, 10) < 1986 && checkdigit === 10) {
         if (parseInt(tin.slice(9), 10) !== 0) { return false; }
       } else {
         return false;
