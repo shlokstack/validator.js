@@ -15,7 +15,7 @@ export function iso7064Check(str) {
       (((parseInt(str[i], 10) + checkvalue) % 10) * 2) % 11;
   }
   checkvalue = checkvalue === 1 ? 0 : 11 - checkvalue;
-  return checkvalue === parseInt(str[10], 10);
+  return checkvalue === Number.parseInt(str[10], 10);
 }
 
 /*
