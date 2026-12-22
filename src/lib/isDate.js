@@ -87,7 +87,7 @@ export default function isDate(input, options) {
   }
 
   if (!options.strictMode) {
-    return Object.prototype.toString.call(input) === '[object Date]' && isFinite(input);
+    return Object.prototype.toString.call(input) === '[object Date]' && Number.isFinite(Number(input));
   }
 
   return false;
