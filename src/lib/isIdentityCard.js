@@ -275,7 +275,7 @@ const validators = {
     const checkBirthDayCode = (birDayCode) => {
       const yyyy = parseInt(birDayCode.substring(0, 4), 10);
       const mm = parseInt(birDayCode.substring(4, 6), 10);
-      const dd = parseInt(birDayCode.substring(6), 10);
+      const dd = Number.parseInt(birDayCode.substring(6), 10);
       const xdata = new Date(yyyy, mm - 1, dd);
       if (xdata > new Date()) {
         return false;
