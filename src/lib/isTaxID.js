@@ -1106,7 +1106,7 @@ function skSkCheck(tin) {
 function slSiCheck(tin) {
   let checksum = 11 - (algorithms.reverseMultiplyAndSum(tin.split('').slice(0, 7).map(a => parseInt(a, 10)), 8) % 11);
   if (checksum === 10) { return parseInt(tin[7], 10) === 0; }
-  return checksum === parseInt(tin[7], 10);
+  return checksum === Number.parseInt(tin[7], 10);
 }
 
 /*
