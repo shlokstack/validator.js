@@ -44,7 +44,7 @@ const PT = (str) => {
   if (checksum > 9) {
     return parseInt(tin[8], 10) === 0;
   }
-  return checksum === parseInt(tin[8], 10);
+  return checksum === Number.parseInt(tin[8], 10);
 };
 
 export const vatMatchers = {
